@@ -7,7 +7,7 @@ lang: en
 
 [Versión en español](privacy-policy.html)
 
-**Effective date:** [PUBLICATION-DATE]
+**Effective date:** December 8, 2026
 
 This policy explains what data **MedVigil** (Android app, `com.medvigil.app`) handles, where it is stored, and how you can delete it.
 

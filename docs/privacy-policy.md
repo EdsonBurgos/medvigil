@@ -7,7 +7,7 @@ lang: es
 
 [English version](privacy-policy-en.html)
 
-**Vigente desde:** [FECHA-DE-PUBLICACIÓN]
+**Vigente desde:** 8 de diciembre de 2026
 
 Esta política explica qué datos maneja **MedVigil** (app para Android, `com.medvigil.app`), dónde se guardan y cómo puedes borrarlos.
 
