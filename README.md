@@ -65,17 +65,33 @@ MedVigil se enfoca en tres cosas:
 
 ## Capturas
 
-| Hoy | Alta de tratamiento | Dosis escalonada |
-|---|---|---|
-| ![Hoy](docs/img/01-hoy.png) | ![Alta](docs/img/02-alta-tratamiento.png) | ![Escalonada](docs/img/03-dosis-escalonada.png) |
+<table>
+  <tr>
+    <td align="center"><img src="docs/img/01-hoy.png" width="240" alt="Hoy"><br><sub>Hoy</sub></td>
+    <td align="center"><img src="docs/img/02-alta-tratamiento.png" width="240" alt="Alta de tratamiento"><br><sub>Alta de tratamiento</sub></td>
+    <td align="center"><img src="docs/img/03-dosis-escalonada.png" width="240" alt="Dosis escalonada"><br><sub>Dosis escalonada</sub></td>
+  </tr>
+</table>
 
-| Notificación | Modo alarma | Historial |
-|---|---|---|
-| ![Notificación](docs/img/04-notificacion.png) | ![Modo alarma](docs/img/05-modo-alarma.png) | ![Historial](docs/img/06-historial.png) |
+<table>
+  <tr>
+    <td align="center"><img src="docs/img/04-notificacion.png" width="240" alt="Notificación"><br><sub>Notificación</sub></td>
+    <td align="center"><img src="docs/img/08-citas.png" width="240" alt="Citas"><br><sub>Citas</sub></td>
+    <td align="center"><img src="docs/img/09-avisos-bateria.png" width="240" alt="Avisos y batería"><br><sub>Avisos y batería</sub></td>
+  </tr>
+</table>
 
-| Reporte PDF | Citas | Avisos y batería |
-|---|---|---|
-| ![Reporte](docs/img/07-reporte.png) | ![Citas](docs/img/08-citas.png) | ![Avisos y batería](docs/img/09-avisos-bateria.png) |
+<!-- Pendientes: descomentar cuando existan las capturas (ver docs/img/LEEME.md)
+<table>
+  <tr>
+    <td align="center"><img src="docs/img/05-modo-alarma.png" width="240" alt="Modo alarma"><br><sub>Modo alarma</sub></td>
+    <td align="center"><img src="docs/img/06-historial.png" width="240" alt="Historial"><br><sub>Historial</sub></td>
+    <td align="center"><img src="docs/img/07-reporte.png" width="240" alt="Reporte PDF"><br><sub>Reporte PDF</sub></td>
+  </tr>
+</table>
+-->
+
+_Datos ficticios. Capturas de un Xiaomi Redmi 9 (Android 12)._
 
 ## Stack
 
