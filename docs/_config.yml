@@ -1,0 +1,9 @@
+title: MedVigil
+description: Recordatorios de tratamientos médicos para Android. Funciona sin conexión.
+lang: es
+theme: minima
+header_pages:
+  - privacy-policy.md
+  - privacy-policy-en.md
+exclude:
+  - img/LEEME.md
